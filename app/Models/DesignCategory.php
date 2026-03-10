@@ -1,0 +1,12 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Model;
+
+class DesignCategory extends Model
+{
+    //
+    protected $table = 'design_category';
+    const UPDATED_AT = null;
+}

@@ -1,0 +1,54 @@
+.login-bg {display: block; background: #FAFAFA; padding: 90px 0 155px;}
+
+.login-bg .login-form-box,
+.login-bg .signup-form {display: block; background: #FFFFFF; padding: 50px 60px; box-shadow: 0 7px 50px rgba(0, 0, 0, 0.08); border-radius: 8px;}
+
+.login-bg h4 {display: block; line-height: 1; font-size: 48px; color: #434C56; font-weight: 500; margin: 0 0 45px; text-align: center;}
+.login-bg p {display: block; line-height: 21px; font-size: 16px; color: #434C56; font-weight: 400; margin: -29px 0 45px; text-align: left;}
+.login-bg .form-row {display: block; margin: 0 0 25px 0;}
+.login-bg .form-row label {display: block; padding: 0; margin: 0; font-size: 14px; color: #637483; font-weight: 500; line-height: 20px;}
+.login-bg .form-row input {display: block; width: 100%; padding: 0; margin: 0; font-size: 14px; color: #637483; font-weight: 500; line-height: 30px; border: 0; border-bottom: 2px solid #EFF1F4;}
+.login-bg .form-row input.btn {line-height: 1; font-size: 15px; font-weight: 600; border: 0px; padding: 16px 32px !important;}
+.login-bg .lost-password-link .forgot-pass-link {text-align: center; display: block; line-height: 1; font-size: 13px; color: #637483; font-weight: 500;}
+
+.login-bg .form-row:hover input,
+.login-bg .form-row input:focus,
+.login-bg .form-row input:not(:placeholder-shown) {border-color: #186CC3 !important;}
+
+.login-bg .form-row input::-webkit-input-placeholder {opacity: 0;}
+.login-bg .form-row input:-ms-input-placeholder {opacity: 0;}
+.login-bg .form-row input::placeholder {opacity: 0 !important;}
+
+.login-bg #forgotPasswordFrm {padding: 0 60px;}
+
+.login-bg .Metronic-alerts {display: flex !important; flex-wrap: wrap; opacity: 1; padding: 24px 22px; background: #FFFFFF; border: 0; box-shadow: 1px 2px 45px -10px #B8C3D5; align-items: center;}
+.login-bg .Metronic-alerts .failed-logo {display: block; padding: 0; margin-right: 24px;}
+.login-bg .Metronic-alerts .success-logo {display: block; padding: 0; margin-right: 24px;}
+.login-bg .Metronic-alerts span.message {display: inline-block; width: calc(100% - 120px); padding: 0; margin: 0; font-size: 16px; color: #637483; font-weight: 500;}
+.login-bg .Metronic-alerts button.close {display: inline-block; padding: 11px; margin: 0 0 0 auto; opacity: 1;}
+.login-bg .Metronic-alerts button.close:hover, .login-bg .login-form-box .Metronic-alerts button.close:hover path {background: #EFF1F4 !important; fill: #186CC3;}
+
+@media(max-width: 1199px){
+	.login-bg h4 {font-size: 40px;}
+}
+
+@media(max-width: 991px) {
+}
+
+@media(max-width: 767px){
+	.login-bg {padding: 30px 0 50px;}
+	.login-bg .login-form-box, .login-bg .signup-form {padding: 30px;}	
+	.login-bg h4 {font-size: 30px; margin-bottom: 20px;}
+	.login-bg p {font-size: 14px; margin: 0 0 35px}
+	.login-bg #forgotPasswordFrm {padding: 0;}
+
+}
+
+@media(max-width: 991px) {
+	.login-bg .login-form-box .Metronic-alerts {padding: 14px 12px;}
+	.login-bg .login-form-box .Metronic-alerts .failed-logo {max-width: 25px; margin-right: 10px;}
+	.login-bg .login-form-box .Metronic-alerts .success-logo {max-width: 25px; margin-right: 10px;}
+	.login-bg .login-form-box .Metronic-alerts span.message {font-size: 13px; line-height: 1.3; width: calc(100% - 86px);}
+	.login-bg .login-form-box .Metronic-alerts button.close {padding: 6px;}
+
+}

@@ -1,0 +1,93 @@
+.order-discussion #chat{
+    padding-left:0;
+    margin:0;
+    list-style-type:none;
+    overflow-y: auto;
+    min-height: 300px;
+    max-height: 400px;
+    border-top:2px solid #fff;
+    border-bottom:2px solid #fff;
+    padding-bottom: 10px;
+}
+.order-discussion  #chat li{
+    padding:10px 30px;
+}
+.order-discussion  #chat h2,#chat h3{
+    display:inline-block;
+    font-size:13px;
+    font-weight:normal;
+    text-transform: capitalize;
+}
+.order-discussion  #chat h3{
+    color:#bbb;
+}
+.order-discussion #chat .entete{
+    margin-bottom:5px;
+}
+.order-discussion #chat .message{
+    padding: 5px 10px;
+    color:#fff;
+    line-height:25px;
+    max-width:90%;
+    display:inline-block;
+    text-align:left;
+    border-radius:5px;
+}
+.order-discussion  #chat .me{
+    text-align:right;
+}
+.order-discussion  #chat .message{
+    background-color:grey;
+}
+.order-discussion  #chat .triangle{
+    width: 0;
+    height: 0;
+    border-style: solid;
+    border-width: 0 10px 10px 10px;
+}
+.order-discussion .footer{   
+    padding: 20px;
+    background-color: #e9eff3;
+    overflow: hidden;
+}
+.order-discussion .footer textarea{
+    resize:none;
+    display: inline;
+    width: calc(100% - 140px);
+    height: 80px;
+    border-radius:3px;
+    padding: 10px;
+    font-size:13px;
+    vertical-align: middle;
+}
+
+.order-discussion .footer #msg_send_btn{margin-left: 25px;}
+
+.order-discussion .footer img{
+    height:30px;
+    cursor:pointer;
+}
+.order-discussion .footer a{
+    text-decoration: none;
+    display: inline-block;
+    padding: 10px 0px 0px;
+}
+
+::-webkit-scrollbar {
+    width: 10px !important;
+}
+::-webkit-scrollbar-thumb {
+    background-color: #cecece;
+}
+::-webkit-scrollbar-thumb {
+    border-radius: 0;
+    box-shadow: none;
+    border: 0;
+}
+
+.att-img-preview .remove-attach-img{color: #ca2d2a; margin-left: 10px; padding: 0;}
+media-list.fancybox-img-link {    
+    margin: 0 !important; width: 50px !important; height: auto !important; display: inline-block; background: transparent !important; vertical-align: middle; margin-left: 10px !important;
+}
+
+.att-img-preview  .remove-attach-img{ padding: 0px !important;}
